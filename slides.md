@@ -28,7 +28,7 @@ favicon: '/img/favicon_c_new.png'
 
 download: 'https://ruslylove.github.io/compro/slides.pdf'
 
-presenter: Dr. Ruslee Sutthaweekul
+presenter: Ruslee Sutthaweekul, PhD
 semester: 1/2026
 subject: 010153002 Computer Programming
 

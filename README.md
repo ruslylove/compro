@@ -2,7 +2,7 @@
 
 This repository contains the complete set of lecture and lab slides for the course **010153002 Computer Programming**.
 
-**Instructor:** Dr. Ruslee Sutthaweekul  
+**Instructor:** Ruslee Sutthaweekul, PhD  
 **Department:** Electrical and Computer Engineering  
 **University:** King Mongkut's University of Technology North Bangkok (KMUTNB), Thailand
 
